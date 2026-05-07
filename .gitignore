@@ -1,0 +1,18 @@
+venv/
+__pycache__/
+*.pyc
+
+# Backup models
+backup_*.pth
+
+# Optional: ignore all epoch models
+transformer_ep*.pth
+
+# Keep only final model
+!transformer.pth
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
